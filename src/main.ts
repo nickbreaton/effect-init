@@ -1,10 +1,10 @@
-import { NodeRuntime } from "@effect/platform-node"
+import { BunRuntime } from "@effect/platform-bun"
 import { Effect } from "effect"
-import { Greeter } from "./services/Greeter.ts"
+import { Greeter } from "./services/Greeter"
 
 const main = Effect.gen(function* () {
   const greeter = yield* Greeter
   yield* greeter.greet("Effect")
 })
 
-NodeRuntime.runMain(main.pipe(Effect.provide(Greeter.layer)))
+BunRuntime.runMain(main.pipe(Effect.provide(Greeter.layer)))

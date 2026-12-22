@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
-    "module": "NodeNext",
+    "module": "Preserve",
+    "moduleResolution": "Bundler",
     "noUnusedLocals": true,
     "noImplicitOverride": true,
     "noUncheckedIndexedAccess": true,
@@ -9,7 +10,7 @@
     "allowImportingTsExtensions": true,
     "erasableSyntaxOnly": true,
     "verbatimModuleSyntax": true,
-    "types": ["node"],
+    "types": ["bun"],
     "plugins": [
       {
         "name": "@effect/language-service",

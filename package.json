@@ -3,8 +3,8 @@
   "type": "module",
   "scripts": {
     "prepare": "effect-tsgo patch --oxlint",
-    "dev": "node --watch src/main.ts",
-    "start": "node src/main.ts",
+    "dev": "bun --watch src/main.ts",
+    "start": "bun src/main.ts",
     "typecheck": "tsc",
     "lint": "oxlint",
     "check": "bun run typecheck && bun run lint"
@@ -12,16 +12,16 @@
   "devDependencies": {
     "@effect/tsgo": "0.78.0",
     "@oxlint/plugins": "1.97.0",
-    "@types/node": "^26.6.12",
+    "@types/bun": "^1.4.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2"
   },
   "dependencies": {
-    "@effect/platform-node": "~4.2.0",
+    "@effect/platform-bun": "~4.2.0",
     "effect": "~4.2.1"
   },
   "engines": {
-    "node": ">=26"
+    "bun": ">=1.4"
   }
 }
